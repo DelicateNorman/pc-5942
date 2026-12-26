@@ -1,0 +1,7 @@
+Condition B ('0.1', '0.5', '1.00000001') T 5.50079468e-5
+Condition B ('1.5', '2.0', '1.00000001') T 0.0005000386549
+Condition B ('2.0', '1.0', '1.00000001') T 0.0003000283019
+Condition B ('4.0', '0.7', '1.00000001') T 0.0003500437295
+Condition B ('8.0', '40.0', '1.00000001') T 0.03600431254
+33 parameter triples passed, including r=1, alpha=b and mu=b.
+At sigma=2, b=1, r=3 the origin lower bound is 2, above 5/3.

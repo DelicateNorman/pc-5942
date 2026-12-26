@@ -1,0 +1,6 @@
+Absorbing energy, both Z bounds and Frobenius norm passed.
+Stationarity, cubic and equilibrium identity passed. Altered cubic rejected.
+Two filtered quantities, angle, variance and covariance constant passed.
+Omission of the covariance term rejected.
+Energy and normalized product derivatives, weighted identity and lag transform passed.
+Omission of the 2L qW term in the weighted identity rejected.
